@@ -1,3 +1,22 @@
+ocis (8.2.4-1) unstable; urgency=medium
+
+  * Security - Update the saml and ws dependencies: #13575
+  * Bugfix - Use a dedicated ICAP client per scan: #13387
+  * Bugfix - Fix slow builds with GNU Make 4.4: #13470
+  * Bugfix - Filter spurious TLS handshake errors from CI test runner output:
+    #13499
+  * Bugfix - Wait for app registry before running WOPI cs3 validator tests: #13504
+  * Bugfix - Remove stale group shares in the share manager: #13561
+  * Bugfix - Only open supported file types in web viewer apps: #13585
+  * Bugfix - Make the share cache locks cancellable: #13597
+  * Bugfix - Cache decoded node attributes: #13597
+  * Bugfix - Reduce the cost of listing storage spaces: #13597
+  * Bugfix - Expose the etag of shared drives: #13597
+  * Enhancement - Harden the Collabora deployment examples: #13389
+  * Enhancement - Update Mockery to 2.53.8: #13470
+
+ -- donmor <donmor3000@hotmail.com>  Thu, 26 Nov 2026 21:07:30 +0000
+
 ocis (8.2.3-1) unstable; urgency=medium
 
   * Security - Bump vulnerable dependencies: #13300
